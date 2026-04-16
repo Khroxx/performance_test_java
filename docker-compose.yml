@@ -1,0 +1,8 @@
+services:
+  spring-boot:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: performance_test_spring_boot
+    ports:
+      - "8082:8082"
